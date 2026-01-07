@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khas Untuk Nur Salsabila Amani</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink-soft: #fdf2f5;
+            --pink-dark: #ad1457;
+            --rose: #ff80ab;
+        }
+
+        body {
+            background-color: var(--pink-soft);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start; /* Supaya boleh scroll ke bawah */
+            min-height: 100vh;
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        /* Skrin Permulaan */
+        #start-screen {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            z-index: 100;
+        }
+
+        .open-btn {
+            padding: 20px 40px;
+            font-size: 1.5rem;
+            font-family: 'Dancing Script', cursive;
+            background-color: white;
+            color: var(--pink-dark);
+            border: 2px solid var(--rose);
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        /* Kotak Surat Besar */
+        .container {
+            display: none;
+            background: rgba(255, 255, 255, 0.95);
+            width: 90%;
+            max-width: 800px; /* Lebih lebar */
+            margin: 40px 20px;
+            padding: 50px;
+            border-radius: 30px;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 5;
+            animation: fadeIn 1.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--pink-dark);
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 1px solid var(--pink-soft);
+            padding-bottom: 10px;
+        }
+
+        #text-container {
+            font-size: 1.2rem; /* Saiz tulisan lebih selesa dibaca */
+            line-height: 2; /* Jarak baris lebih luas */
+            color: #333;
+            text-align: justify;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 3px;
+            height: 1.2rem;
+            background-color: var(--pink-dark);
+            margin-left: 5px;
+            animation: blink 0.8s infinite;
+            vertical-align: middle;
+        }
+
+        @keyframes blink { 50% { opacity: 0; } }
+
+        .hearts {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+<audio id="myAudio" loop>
+  <source src="lagu.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hearts" id="hearts-container"></div>
+
+<div id="start-screen">
+    <button class="open-btn" onclick="startEverything()">Klik Untuk Salsabila ❤️</button>
+</div>
+
+<div class="container" id="main-container">
+    <h1>For you Nur Salsabila Amani...</h1>
+    <div id="text-container"></div><span class="cursor" id="cursor"></span>
+    <div style="height: 50px;"></div> </div>
+
+<script>
+    const message = `Hai Nur Salsabila Amani Binti Abdul Rahman...
+
+Hai u and i know u don't want to talk to me cause i'm menyerabutkan i know that but this is for you. Salsabila Amani i want to sorryy to you what i did yess i'm soo sorryy to you and i want to say thankyou cause u make me the happiest version of myself. 
+
+I know u nak sangat sangat i lupakan u i move on dengan u yes i know u want that but i never make that happen cause i keep my promise sal i never forget it till today i never break it cause i love you sooo muchh. Yes i know i'm too obbsesed with youu yes i know u serabut dengan i yess i yang salah i know.
+
+So what i say i did i never give up on u. Sebenci mane pun u dekat i sekalipun i never benci u i will be here keep loving u waiting for u and chase u and yess u dah taknak ade bf sebab u taknak jaga hati laki u nak rasa bebas on urself yes i know wakk.
+
+i understand what u want yess but i'm here to fix us. Don't u remember u make a promise with me kalau ade ape ape pun masalah between us we fix it together kan? i remember all 5 promise u make with me i remember all that and i will never break it. Sooo pleaseeee taknak bagi second chance pun takpe bagilah the last chance supaya i boleh buktikan kpd u this time u will get love that u really want.
+
+i want to give the best for you i want to be the best partner to you pleasee let me buktikan kalini pelase i'm beggingggggg to you Salsabila Amaniiii. If u say i bukan suka u sbb love tapi nafsu but remember u lah orang pertama i kejar sampai macam ni merayu sampai macam ni and if i love u sebab nafsu baik i pergi kat ex i tu tapi kenapa i tak pergi? causeee i love you soo much takde kene mengenaa pasal bende tu and i reallyy soorryyy pasal yang lepas wakk i'm really sorryyy let me take the responsibilityy i promise promise takkann buat dah let me buktikan u please kalini.
+
+Kalau u taknak jaga hati i pun takpeee nak minat kpop un takpee nak berkawan ngn sape sape pun takpee taknak update pun takpee even kalau nak palau i pun takpe taknak call i pun takpee it's okayy wakk takpee i takee that cause i reallyy want you i reallyy love you sooo much and kalau u cakap "bukannya u sorang pp dalam dunia ni ramai lagi" yess i accept that but untuk dapat seorang perempuan yang baik macam u yang boleh buat i happyy the happiest version of myself only u salsabilaa amanii takde dahhh i dah lost interestt kat mane mane pp even secantik ape pun pp tu i will i will heree to be with u.
+
+i will keep my promise salsabilaa please let me have the second chance pleasee u already promisee to mee pleasee taknak layan i pun takpee taknakk call pun takpee i acceptt that let me fix all this cause it all my fault sal it's all my fault soo pleasee i'm beggingg u pleaseeee let me have the last chance to me provee to u i can give the best version of myself to you
+
+and kalau u cakap "why baru nak berubah sekarang? kenapa bukan time relay" Salsabila Amani, i already promise to myself already bersumpah in this new new i give the best to you better for you Salsabila Amani even tak break sekalipun i will change myself to you yess i know i kuat jeles yess and i want to change that pleasee pleasee pleasee give me last chance Salsabila Amanii pleaseee please LASTT FOR MEE PLEASEE I'M BEGGINGG TO YOU SOO MUCHH
+
+ i will never never move on and i will never give up i will never carii orang lain no no noo noo 100% noo cause i love youuu so muchhh i reallyyyy important to mee pleaseee give me last chance pleasee unblock mee pleasee acceptt meee for the last timee pleasee unblockk pleasee i'm beggingg you pleasee Nur Salsabilaa Amani pleasee i takkan larang u tu ini dahh but u larang lahh i punn larangg lahhh i will understand u pleasee please i'm begging pleasee PLEASEEE`;
+
+    const textContainer = document.getElementById('text-container');
+    const audio = document.getElementById('myAudio');
+    const cursor = document.getElementById('cursor');
+    let index = 0;
+
+    function startEverything() {
+        audio.play().catch(e => console.log("Audio play deferred"));
+        document.getElementById('start-screen').style.display = 'none';
+        document.getElementById('main-container').style.display = 'block';
+        
+        typeEffect();
+        setInterval(createHeart, 300);
+    }
+
+    function typeEffect() {
+        if (index < message.length) {
+            textContainer.textContent += message.charAt(index);
+            index++;
+            
+            // AUTO-SCROLL: Skrin akan turun sendiri bila taip
+            window.scrollTo(0, document.body.scrollHeight);
+            
+            setTimeout(typeEffect, 50); 
+        } else {
+            cursor.style.display = 'none';
+        }
+    }
+
+    function createHeart() {
+        const heart = document.createElement('div');
+        heart.innerHTML = '❤️';
+        heart.className = 'hearts';
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.top = '-20px';
+        heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+        heart.style.opacity = Math.random();
+        heart.style.transition = 'transform 5s linear, opacity 5s';
+        
+        document.getElementById('hearts-container').appendChild(heart);
+
+        setTimeout(() => {
+            heart.style.transform = `translateY(105vh) rotate(${Math.random() * 360}deg)`;
+            heart.style.opacity = '0';
+        }, 100);
+
+        setTimeout(() => { heart.remove(); }, 6000);
+    }
+</script>
+
+</body>
+</html>
